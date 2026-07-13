@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handcrafted Cafe & Roastery | Specialty Coffee Bhopal</title>
+    
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Indulge in Bhopal's finest specialty coffee, artisan bakery, and premium breakfast at Handcrafted Cafe & Roastery. Experience an immersive 3D specialty coffee journey.">
+    <meta name="keywords" content="Specialty Coffee Bhopal, Roastery Bhopal, Cafe in Bhopal, Artisan Bakery, Best Coffee Bhopal, Handcrafted Cafe">
+    <meta name="author" content="Handcrafted Cafe & Roastery">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Cinematic Loader -->
+    <div id="loader">
+        <div class="loader-content">
+            <svg class="loader-logo" viewBox="0 0 100 100" width="80" height="80">
+                <!-- Glowing Coffee Bean Outline -->
+                <path d="M50 15 C68 15, 80 30, 80 50 C80 70, 68 85, 50 85 C32 85, 20 70, 20 50 C20 30, 32 15, 50 15 Z" fill="none" stroke="#D4AF37" stroke-width="2"/>
+                <path d="M50 15 C45 35, 55 65, 50 85" fill="none" stroke="#D4AF37" stroke-width="2" stroke-dasharray="2,2"/>
+                <circle cx="50" cy="50" r="40" fill="none" stroke="#D4AF37" stroke-width="0.5" stroke-opacity="0.3"/>
+            </svg>
+            <div class="loader-steam">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <h1 class="loader-title">Handcrafted</h1>
+            <p class="loader-subtitle">CAFE & ROASTERY</p>
+        </div>
+    </div>
+
+    <!-- 3D Canvas Background Container -->
+    <div id="canvas-container">
+        <canvas id="webgl-canvas"></canvas>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header id="main-header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#home" class="nav-logo">
+                    <span class="logo-serif">Handcrafted</span>
+                </a>
+                
+                <div class="nav-links">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#menu" class="nav-link">Menu</a>
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                    <a href="#reviews" class="nav-link">Reviews</a>
+                    <a href="#reservation" class="nav-link">Reservation</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+
+                <div class="nav-cta">
+                    <a href="#reservation" class="btn btn-nav">Book Table</a>
+                </div>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-menu">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#menu" class="mobile-link">Menu</a>
+            <a href="#gallery" class="mobile-link">Gallery</a>
+            <a href="#reviews" class="mobile-link">Reviews</a>
+            <a href="#reservation" class="mobile-link">Reservation</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="#reservation" class="btn btn-primary btn-mobile-cta">Book Table</a>
+        </div>
+    </header>
+
+    <!-- Scroll Content Container -->
+    <main id="scroll-wrapper">
+
+        <!-- Hero Section -->
+        <section id="home" class="section hero-section">
+            <div class="hero-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-text-block">
+                    <h1 class="hero-title gsap-reveal">Handcrafted Cafe & Roastery</h1>
+                    <p class="hero-subtitle gsap-reveal">Freshly Roasted Coffee • Artisan Bakery • Breakfast & Brunch</p>
+                    <div class="hero-ctas gsap-reveal">
+                        <a href="#menu" class="btn btn-primary magnetic-btn">View Menu</a>
+                        <a href="#reservation" class="btn btn-secondary magnetic-btn">Reserve Table</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mouse Scroll Indicator -->
+            <div class="scroll-indicator">
+                <span class="mouse-icon">
+                    <span class="mouse-wheel"></span>
+                </span>
+                <span class="scroll-text">Scroll to Roastery</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="grid-split">
+                    <!-- Left: Immersive Visual -->
+                    <div class="about-image-wrapper gsap-image-reveal">
+                        <img data-src="assets/images/about_roaster.jpg" src="assets/images/about_roaster.jpg" alt="Artisan Coffee Roasting in Bhopal" class="about-img lazy-img">
+                        <div class="image-border-decoration"></div>
+                    </div>
+
+                    <!-- Right: Storytelling content -->
+                    <div class="about-text-content">
+                        <span class="section-tag font-accent">The Roastery</span>
+                        <h2 class="section-title">Where Every Bean Has a Story</h2>
+                        <p class="section-desc">At Handcrafted Cafe & Roastery, we redefine the coffee experience in Bhopal. Our beans are ethically sourced from single-estate Indian estates and micro-lot growers, roasted meticulously in-house to unlock their unique flavor profile.</p>
+                        
+                        <div class="about-stats-grid">
+                            <div class="stat-card glass-card">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label">Specialty Arabica</span>
+                            </div>
+                            <div class="stat-card glass-card">
+                                <span class="stat-number">In-House</span>
+                                <span class="stat-label">Drum Roaster</span>
+                            </div>
+                        </div>
+
+                        <p class="section-desc-secondary">From manual V60 pour-overs to cold brews steeped to perfection, we bring true craftsmanship to every single cup. Complemented by our artisan bakery with pastries baked fresh every dawn.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Signature Menu Section -->
+        <section id="menu" class="section menu-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag font-accent font-gold">Signature Selects</span>
+                    <h2 class="section-title">Explore Our Crafted Offerings</h2>
+                    
+                    <!-- Menu Category Selector -->
+                    <div class="menu-tabs">
+                        <button class="menu-tab-btn active" data-category="all">All Selection</button>
+                        <button class="menu-tab-btn" data-category="coffee">Specialty Coffee</button>
+                        <button class="menu-tab-btn" data-category="bakery">Artisan Bakery</button>
+                        <button class="menu-tab-btn" data-category="kitchen">Kitchen Classics</button>
+                    </div>
+                </div>
+
+                <div class="menu-grid">
+                    <!-- Item 1: Cappuccino (Coffee) -->
+                    <div class="menu-card glass-card tilt-card" data-category="coffee">
+                        <div class="menu-card-img-wrapper">
+                            <img src="assets/images/menu_cappuccino.jpg" alt="Specialty Cappuccino" class="menu-card-img">
+                            <div class="card-reflection"></div>
+                        </div>
+                        <div class="menu-card-info">
+                            <div class="menu-card-header">
+                                <h3 class="menu-card-title">Cappuccino</h3>
+                                <span class="menu-card-price">₹180</span>
+                            </div>
+                            <p class="menu-card-desc">Signature espresso, steamed organic milk, silky velvet microfoam, topped with a dusting of roasted cocoa.</p>
+                            <span class="menu-card-tag">Specialty Coffee</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Choco Frappe Crumble (Coffee) -->
+                    <div class="menu-card glass-card tilt-card" data-category="coffee">
+                        <div class="menu-card-img-wrapper">
+                            <img src="assets/images/menu_cappuccino.jpg" alt="Choco Frappe Crumble" class="menu-card-img grayscale-low">
+                            <div class="card-reflection"></div>
+                        </div>
+                        <div class="menu-card-info">
+                            <div class="menu-card-header">
+                                <h3 class="menu-card-title">Choco Frappe Crumble</h3>
+                                <span class="menu-card-price">₹240</span>
+                            </div>
+                            <p class="menu-card-desc">Blended double shot espresso, Belgian chocolate sauce, crushed chocolate chip cookies, whipped vanilla cream.</p>
+                            <span class="menu-card-tag">Cold Coffee</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Croissant (Bakery) -->
+                    <div class="menu-card glass-card tilt-card" data-category="bakery">
+                        <div class="menu-card-img-wrapper">
+                            <img src="assets/images/menu_croissant.jpg" alt="Butter Croissant" class="menu-card-img">
+                            <div class="card-reflection"></div>
+                        </div>
+                        <div class="menu-card-info">
+                            <div class="menu-card-header">
+                                <h3 class="menu-card-title">Croissant</h3>
+                                <span class="menu-card-price">₹150</span>
+                            </div>
+                            <p class="menu-card-desc">AOP butter laminated pastry, flaky exterior with soft honeycomb layers inside. Baked fresh every morning.</p>
+                            <span class="menu-card-tag">Artisan Bakery</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 4: Affogato Triple Coffee (Coffee) -->
+                    <div class="menu-card glass-card tilt-card" data-category="coffee">
+                        <div class="menu-card-img-wrapper">
+                            <img src="assets/images/menu_cappuccino.jpg" alt="Affogato Triple Coffee" class="menu-card-img sepia-low">
+                            <div class="card-reflection"></div>
+                        </div>
+                        <div class="menu-card-info">
+                            <div class="menu-card-header">
+                                <h3 class="menu-card-title">Affogato Triple Coffee</h3>
+                                <span class="menu-card-price">₹210</span>
+                            </div>
+                            <p class="menu-card-desc">Velvety Madagascar vanilla bean gelato drowned in a hot double ristretto espresso, shot of hazelnut syrup.</p>
+                            <span class="menu-card-tag">Specialty Dessert</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 5: Falafel Wrap (Kitchen) -->
+                    <div class="menu-card glass-card tilt-card" data-category="kitchen">
+                        <div class="menu-card-img-wrapper">
+                            <img src="assets/images/about_roaster.jpg" alt="Gourmet Falafel Wrap" class="menu-card-img hue-rotate-low">
+                            <div class="card-reflection"></div>
+                        </div>
+                        <div class="menu-card-info">
+                            <div class="menu-card-header">
+                                <h3 class="menu-card-title">Falafel Wrap</h3>
+                                <span class="menu-card-price">₹220</span>
+                            </div>
+                            <p class="menu-card-desc">House-made herb falafels, smoked hummus, pickled turnip, heirloom greens wrapped in a fresh sourdough flatbread.</p>
+                            <span class="menu-card-tag">Kitchen Selection</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 6: Peri Peri Fries (Kitchen) -->
+                    <div class="menu-card glass-card tilt-card" data-category="kitchen">
+                        <div class="menu-card-img-wrapper">
+                            <img src="assets/images/menu_fries.jpg" alt="Peri Peri Fries" class="menu-card-img">
+                            <div class="card-reflection"></div>
+                        </div>
+                        <div class="menu-card-info">
+                            <div class="menu-card-header">
+                                <h3 class="menu-card-title">Peri Peri Fries</h3>
+                                <span class="menu-card-price">₹160</span>
+                            </div>
+                            <p class="menu-card-desc">Thick-cut skin-on potatoes, fried golden and tossed in our fiery house peri-peri spice blend. Served with mint mayo.</p>
+                            <span class="menu-card-tag">Kitchen Selection</span>
+                        </div>
+                    </div>
+
+                    <!-- Item 7: Grown-Up Hot Chocolate (Coffee) -->
+                    <div class="menu-card glass-card tilt-card" data-category="coffee">
+                        <div class="menu-card-img-wrapper">
+                            <img src="assets/images/menu_cappuccino.jpg" alt="Grown-Up Hot Chocolate" class="menu-card-img brightness-low">
+                            <div class="card-reflection"></div>
+                        </div>
+                        <div class="menu-card-info">
+                            <div class="menu-card-header">
+                                <h3 class="menu-card-title">Grown-Up Hot Chocolate</h3>
+                                <span class="menu-card-price">₹200</span>
+                            </div>
+                            <p class="menu-card-desc">70% Single Origin Ecuadorian cocoa, infused with cinnamon and orange zest, steamed thick and creamy.</p>
+                            <span class="menu-card-tag">Specialty Cocoa</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section gallery-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag font-accent">Gallery</span>
+                    <h2 class="section-title">Captured Elements</h2>
+                </div>
+
+                <div class="masonry-gallery">
+                    <!-- Photo 1 -->
+                    <div class="gallery-item size-tall gsap-gallery-reveal">
+                        <img src="assets/images/about_roaster.jpg" alt="Coffee Brewing details" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="gallery-caption">Custom Coffee Roaster drum</span>
+                        </div>
+                        <div class="gallery-reflection"></div>
+                    </div>
+                    
+                    <!-- Photo 2 -->
+                    <div class="gallery-item size-wide gsap-gallery-reveal">
+                        <img src="assets/images/menu_cappuccino.jpg" alt="Cappuccino Serve" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="gallery-caption">Sip the Artistry</span>
+                        </div>
+                        <div class="gallery-reflection"></div>
+                    </div>
+
+                    <!-- Photo 3 -->
+                    <div class="gallery-item gsap-gallery-reveal">
+                        <img src="assets/images/menu_fries.jpg" alt="Side Dishes" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="gallery-caption">Crispy Golden Peri-Peri Selection</span>
+                        </div>
+                        <div class="gallery-reflection"></div>
+                    </div>
+
+                    <!-- Photo 4 -->
+                    <div class="gallery-item size-small gsap-gallery-reveal">
+                        <img src="assets/images/menu_croissant.jpg" alt="Baking Croissant" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <span class="gallery-caption">Freshly Baked Morning Pastries</span>
+                        </div>
+                        <div class="gallery-reflection"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="reviews" class="section testimonials-section">
+            <div class="container">
+                <div class="testimonials-header-block">
+                    <div class="testimonials-title-area">
+                        <span class="section-tag font-accent font-gold">Reviews</span>
+                        <h2 class="section-title">What Our Guests Say</h2>
+                    </div>
+                    <!-- Google Rating display -->
+                    <div class="rating-display glass-card">
+                        <span class="google-logo">Google</span>
+                        <div class="rating-details">
+                            <span class="rating-score">4.3 ★</span>
+                            <span class="reviews-count">800+ reviews</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Horizontal scrolling carousel -->
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <!-- Card 1 -->
+                        <div class="testimonial-card glass-card">
+                            <div class="card-quote-icon">“</div>
+                            <p class="testimonial-text">"Absolutely the best coffee in Bhopal. The baristas are extremely knowledgeable and create a beautiful customized experience. The croissant was warm and buttery, perfect match."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar default-avatar">A</div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Aditya Sharma</h4>
+                                    <span class="author-meta">Local Guide</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="testimonial-card glass-card">
+                            <div class="card-quote-icon">“</div>
+                            <p class="testimonial-text">"Handcrafted Cafe has such a luxury vibe. The Choco Frappe Crumble is decadent, and their Peri Peri fries are the crispiest in town. Excellent service and beautifully cozy interiors."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar default-avatar">P</div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Pooja Patel</h4>
+                                    <span class="author-meta">Verified Reviewer</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="testimonial-card glass-card">
+                            <div class="card-quote-icon">“</div>
+                            <p class="testimonial-text">"I love coming here for weekend brunch. The French press experience is educational and tastes amazing. The falafel wrap is highly recommended for lunch. Bhopal needed this level of quality!"</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar default-avatar">K</div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Kabir Mehta</h4>
+                                    <span class="author-meta">Coffee Enthusiast</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 (Duplicate for infinite carousel loop feel) -->
+                        <div class="testimonial-card glass-card">
+                            <div class="card-quote-icon">“</div>
+                            <p class="testimonial-text">"The volumetric lighting and warm aesthetic inside this cafe are gorgeous. The coffee has excellent acidity notes and is roasted in house. Grown-Up Hot Chocolate is a must try."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar default-avatar">R</div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Riya Sen</h4>
+                                    <span class="author-meta">Regular Guest</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation Section -->
+        <section id="reservation" class="section reservation-section">
+            <div class="container reservation-container">
+                <div class="reservation-box glass-card">
+                    <div class="reservation-header text-center">
+                        <span class="section-tag font-accent">Table Booking</span>
+                        <h2 class="section-title">Secure a Table</h2>
+                        <p class="section-subtitle">Limitless roasting, premium bakery, coffee memories.</p>
+                    </div>
+
+                    <form id="booking-form" class="reservation-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="book-name">Full Name</label>
+                                <input type="text" id="book-name" required placeholder="Your name">
+                                <span class="input-line"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="book-phone">Phone Number</label>
+                                <input type="tel" id="book-phone" required placeholder="+91 XXXXX XXXXX">
+                                <span class="input-line"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="book-guests">Guests</label>
+                                <select id="book-guests" required>
+                                    <option value="2" selected>2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                    <option value="6">6+ Guests</option>
+                                </select>
+                                <span class="input-line"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="book-date">Date</label>
+                                <input type="date" id="book-date" required>
+                                <span class="input-line"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="book-time">Time</label>
+                                <input type="time" id="book-time" required>
+                                <span class="input-line"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="book-message">Special Notes (Optional)</label>
+                            <textarea id="book-message" rows="3" placeholder="Let us know about food preferences, seating choice..."></textarea>
+                            <span class="input-line"></span>
+                        </div>
+
+                        <div class="form-submit-container">
+                            <button type="submit" class="btn btn-primary btn-submit magnetic-btn" id="btn-reserve">Reserve Table</button>
+                        </div>
+                    </form>
+
+                    <!-- Success Overlay -->
+                    <div class="booking-success-overlay">
+                        <div class="success-message">
+                            <div class="success-icon">
+                                <svg viewBox="0 0 52 52">
+                                    <circle class="success-circle" cx="26" cy="26" r="25" fill="none"/>
+                                    <path class="success-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                                </svg>
+                            </div>
+                            <h3>Reservation Confirmed</h3>
+                            <p>We've reserved a special table for you. A confirmation SMS has been sent to your number. We look forward to roasting for you.</p>
+                            <button class="btn btn-secondary btn-close-success">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="grid-split">
+                    <!-- Left: Contact Details -->
+                    <div class="contact-details-box">
+                        <span class="section-tag font-accent font-gold">Find Us</span>
+                        <h2 class="section-title">Visit Handcrafted</h2>
+                        
+                        <div class="contact-info-list">
+                            <div class="contact-info-item glass-card">
+                                <div class="info-icon">📍</div>
+                                <div class="info-text">
+                                    <h4>Address</h4>
+                                    <p>E-5 Arera Colony, Bittan Market, Bhopal, Madhya Pradesh 462016, India</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item glass-card">
+                                <div class="info-icon">📞</div>
+                                <div class="info-text">
+                                    <h4>Phone</h4>
+                                    <p>+91 755 429 7984</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item glass-card">
+                                <div class="info-icon">🕒</div>
+                                <div class="info-text">
+                                    <h4>Opening Hours</h4>
+                                    <p>Mon - Sun: 8:00 AM - 11:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Media -->
+                        <div class="social-block">
+                            <h4>Join the Conversation</h4>
+                            <div class="social-links">
+                                <a href="#" class="social-icon-btn" aria-label="Instagram">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                                </a>
+                                <a href="#" class="social-icon-btn" aria-label="Facebook">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                                </a>
+                                <a href="#" class="social-icon-btn" aria-label="Twitter">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Customized Map Visualization -->
+                    <div class="contact-map-wrapper glass-card">
+                        <div id="interactive-map">
+                            <!-- Custom Luxury Dark-themed Stylized Interactive Map -->
+                            <div class="map-bg"></div>
+                            <div class="map-grid-overlay"></div>
+                            <div class="map-glow-points">
+                                <div class="glow-point active-point" style="top: 52%; left: 48%;">
+                                    <span class="radar-ring"></span>
+                                    <span class="center-dot"></span>
+                                </div>
+                            </div>
+                            <div class="map-overlay-card glass-card">
+                                <h4 class="font-accent">Handcrafted Cafe</h4>
+                                <p>Bittan Market, Arera Colony</p>
+                                <span class="map-card-status">Open Now</span>
+                            </div>
+                            <!-- Map controls mockup -->
+                            <div class="map-controls">
+                                <button class="map-ctrl-btn" id="map-zoom-in">+</button>
+                                <button class="map-ctrl-btn" id="map-zoom-out">-</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="main-footer">
+            <div class="container footer-container">
+                <div class="footer-brand-section">
+                    <h3 class="footer-logo font-accent">Handcrafted</h3>
+                    <p class="footer-brand-desc">Ethically roasted coffee beans, artisanal bakery delights, and custom brunch experiences curated with love in Bhopal, India.</p>
+                    
+                    <form class="newsletter-form">
+                        <label for="newsletter-email">Subscribe for Exclusive Roasts</label>
+                        <div class="newsletter-input-group">
+                            <input type="email" id="newsletter-email" required placeholder="Enter your email">
+                            <button type="submit" class="btn btn-primary btn-newsletter-submit">→</button>
+                        </div>
+                        <span class="newsletter-status"></span>
+                    </form>
+                </div>
+
+                <div class="footer-links-grid">
+                    <div class="footer-links-col">
+                        <h4>Explore</h4>
+                        <a href="#home">Home</a>
+                        <a href="#about">About Our Roastery</a>
+                        <a href="#menu">Crafted Menu</a>
+                        <a href="#gallery">Gallery</a>
+                    </div>
+                    <div class="footer-links-col">
+                        <h4>Support</h4>
+                        <a href="#reservation">Book Table</a>
+                        <a href="#reviews">Reviews</a>
+                        <a href="#contact">Find Us</a>
+                        <a href="#contact">Opening Hours</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="container footer-bottom-container">
+                    <p class="copyright">&copy; 2026 Handcrafted Cafe & Roastery. All rights reserved. Created with absolute craftsmanship.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- External Scripts from CDN (Three.js and GSAP with ScrollTrigger) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/three-scene.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
